@@ -132,16 +132,6 @@ A portfolio of hands-on Salesforce declarative automation demos showcasing **Sal
 
 ---
 
-## 🎬 Running the 3-Minute Demo
-
-1. **Trigger Lead Intake:** Open the published Experience Site URL (in Incognito) or run `Hot Lead Intake Form` and submit.
-2. **Verify Automation:** Refresh the **Sales** app → check the **Bell Icon** for the `Speed-to-Lead Alert` and open the new Lead's **Activity** timeline for the Follow Up Task.
-3. **Convert & Guide:** Convert the Lead into an Opportunity with **Amount = `£75,000`** → confirm the **Executive Warning Banner** appears.
-4. **Close the Deal:** Move the Opportunity through the **Sales Path** to **Closed Won** → confirm **Celebrations** confetti fires.
-5. **Refresh Analytics:** Open the **Sales Home** tab → refresh the **Executive Sales Pulse** gauge chart to confirm the total increases by `£75,000`.
-
----
-
 ## 🛠️ Troubleshooting & Lessons Learned
 
 * **Required Lead Fields:** Both `LastName` and `Company` are mandatory on the `Lead` object. If hidden from the Screen Flow UI, they must be defaulted inside the `Create Records` element to avoid `REQUIRED_FIELD_MISSING` faults.
