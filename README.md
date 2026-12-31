@@ -24,7 +24,7 @@ The demo connects two Salesforce Flows with native Sales Cloud UX and Experience
 | Component | Type | Purpose |
 | :--- | :--- | :--- |
 | `Hot Lead Intake Form` | Screen Flow (API v68) | Public/simplified lead intake, sets `Rating = Hot`, displays confirmation date |
-| `Hot Lead Automation - V1` | Record-Triggered Flow | Triggers on Lead creation (`Rating = Hot`) to create a task & send bell alert |
+| `Hot Lead Automation` | Record-Triggered Flow | Triggers on Lead creation (`Rating = Hot`) to create a task & send bell alert |
 | `Hot Lead Alert` | Custom Notification | Desktop & Mobile push alert sent to the Lead Owner |
 | `Speed-to-Lead Hub` | Experience Cloud Site | Hosts the embedded Screen Flow component |
 | `Executive Sales Pulse` | Dashboard | Gauge chart tracking live Closed Won revenue on the Sales Home page |
